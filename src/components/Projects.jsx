@@ -5,40 +5,45 @@ function Projects() {
     {
       id: 1,
       name: "Bennie Accessories",
-      description: "lorem.......",
-      tech: "React, tailwindCss, Supabase, Paystack",
+      description:
+        "A full-stack jewelry store with real payment processing. Built with React and Supabase — features product management, Paystack checkout with server-side payment verification, and a custom admin dashboard. Live and taking real orders.",
+      tech: "React.TailwindCSS . Supabase . Paystack . Vercel",
       image: "/images/bennie-accessories.png",
       link: "https://bennieaccessories.vercel.app",
     },
     {
       id: 2,
       name: "BMW-GM",
-      description: "lorem...",
-      tech: "React, Supabase, tailwindCss",
+      description:
+        "BMW-GM is a web-based membership management system built with React, Tailwind CSS, and Supabase. It streamlines member registration, administrative record management, digital membership card generation, and QR-code verification. The platform combines a responsive interface with backend integration, authentication, and secure data management to deliver an organized and efficient membership experience.",
+      tech: "React. Supabase. TailwindCSS",
       image: "/images/bmwgm.png",
       link: "https://www.bmwgm.com",
     },
     {
       id: 3,
       name: "AA-Zaura",
-      description: "loremm..",
-      tech: "React, tailwindCss",
+      description:
+        "A sophisticated, fully responsive biography and legacy website for a prominent Nigerian businessman and political figure. Built with modern web technologies to deliver an editorial-quality digital presence.",
+      tech: "React . TailwindCSS . Framer Motion . React Router, ReactHelmet Asyn(SEO metadata)",
       image: "/images/aa-zaura.png",
       link: "https://www.aa-zaura.com",
     },
     {
       id: 4,
       name: "LuxProperty",
-      description: "loremm..",
-      tech: "React, tailwindCss, Supabase",
+      description:
+        "A full-stack real estate platform built for a client, designed to showcase premium property listings and streamline client inquiries.",
+      tech: "React .TailwindCSS. Supabase",
       image: "/images/luxproperty.png",
       link: "https://luxproperty.vercel.app",
     },
     {
       id: 5,
       name: "Ember & Ash",
-      description: "loremm..",
-      tech: "HTML, CSS, Supabase, JAVASCRIPT",
+      description:
+        "Ember & Ash is a modern e-commerce restaurant website that enables customers to explore an interactive food menu, view meal details and prices, add items to a shopping cart, and proceed to checkout. Designed with a focus on visual appeal, usability, and responsive layouts, the platform delivers a convenient online food-ordering experience across devices.",
+      tech: "HTML. CSS. Supabase . JAVASCRIPT",
       image: "/images/ember&ash.png",
       link: "https://restaurant-frontend-plum-beta.vercel.app",
     },
