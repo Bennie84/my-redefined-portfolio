@@ -47,6 +47,15 @@ function Projects() {
       image: "/images/ember&ash.png",
       link: "https://restaurant-frontend-plum-beta.vercel.app",
     },
+    {
+      id: 6,
+      name: "Swivo",
+      description:
+        "Swivo is a web-based logistics management platform designed to help logistics companies streamline their delivery operations, manage riders, track shipments, and monitor delivery activities from a centralized dashboard.",
+      tech: "React . TailwindCSS . Supabase . Framer Motion . React Router",
+      image: "/images/swivo-img.png",
+      link: "https://swivo-logistics.vercel.app",
+    },
   ];
 
   return (
